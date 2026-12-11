@@ -26,10 +26,6 @@ I risultati della analisi possono vedersi nei badge in alto. Per approfondire i 
 Per approfondire i risultati dell'analisi architetturale bisogna andare in Actions, cliccare sul workflow più in alto e poi su Architectural Tests
 
 
-### Environment Variables:
-- **Nome:** `DB_PASSWORD`
-- **Valore:** `ProgettoOOPGruppo27`
-
 ### Credenziali di Test per l'Accesso:
 **Amministratore:**
 - Username `admTramontana` | Password `pass`
